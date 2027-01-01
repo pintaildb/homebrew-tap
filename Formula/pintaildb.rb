@@ -1,28 +1,28 @@
 class Pintaildb < Formula
   desc "Analytical SQL database engine written in Rust"
   homepage "https://pintaildb.github.io/pintaildb/"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.2/pintaildb-v0.4.2-aarch64-apple-darwin.tar.xz"
-      sha256 "2c65da23d4f73e748aaf294f513610c52d23c8ef501028dec40f62f72c0a717d"
+      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.3/pintaildb-v0.4.3-aarch64-apple-darwin.tar.xz"
+      sha256 "89f3e0dde3ee1e1fb7783cba0d55946f34cc1e2baebf05bb704315bc0a813bcf"
     end
     on_intel do
-      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.2/pintaildb-v0.4.2-x86_64-apple-darwin.tar.xz"
-      sha256 "cd8afb527b2171c551c21e91f459685963eab64faa76e586d9ee55281944fc39"
+      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.3/pintaildb-v0.4.3-x86_64-apple-darwin.tar.xz"
+      sha256 "0d94976f091b2cbc8150485ef0d3f7846f063a662b1517e590ce7ed3141bb88a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.2/pintaildb-v0.4.2-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b343d3cdeb2937a3a29a3c53c4ed2fd6327c6fff4ab675bb533375ec781a05ab"
+      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.3/pintaildb-v0.4.3-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c08327e2c5a9a6704dd13e18015ed912a3bd06c2effd01d285c01ebef33a4d97"
     end
     on_intel do
-      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.2/pintaildb-v0.4.2-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a38873163482d0e953e03aa7c2aed778924887b66a38a40974c6a170dd65126e"
+      url "https://github.com/pintaildb/pintaildb/releases/download/v0.4.3/pintaildb-v0.4.3-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "59f520a8fceff17367ef46edd0514b3f8c9fb189bcfd7b09bd6b256c75724700"
     end
   end
 
